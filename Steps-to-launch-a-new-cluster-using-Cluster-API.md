@@ -65,7 +65,7 @@ sudo systemctl status docker
 sudo su
 kind create cluster
 
-to test this: kubectl cluster-ino --context kind-kind
+to test this: kubectl cluster-info --context kind-kind
 ```
 
 ## Install clusterctl
